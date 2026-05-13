@@ -4,7 +4,15 @@ RegEngine is an FSMA 204 traceability evidence layer for food suppliers and oper
 
 It sits beside existing ERP, EDI, and supplier systems, turns supply-chain records into FDA-required CTE/KDE evidence, and produces audit-ready exports without asking customers to replace their system of record.
 
-## Current Product State
+## Start Here
+
+- [Product proof](https://www.regengine.co/proof): download synthetic FSMA CSV, EPCIS 2.0 JSON-LD, and audit evidence bundles.
+- [Public verifier](https://www.regengine.co/verify): check bundle hash-chain integrity without trusting RegEngine infrastructure.
+- [Recall drill](https://www.regengine.co/proof/recall-drill): reproduce the synthetic recall-drill proof path.
+- [Core repository](https://github.com/regengine/RegEngine): product application, API, frontend, evidence store, and export surfaces.
+- [Inflow Lab](https://github.com/regengine/inflow-lab): deterministic simulator for demos, onboarding, and ingestion testing.
+
+## Product Spine
 
 The product is focused on one narrow compliance spine:
 
@@ -18,7 +26,7 @@ source records
   -> audit, recall drill, and FDA export surfaces
 ```
 
-What is demonstrable today:
+## What Is Demonstrable Today
 
 - FSMA CTE/KDE intake through webhook, CSV, EPCIS 2.0, and EDI-oriented paths.
 - Inflow Workbench preflight, readiness scoring, fix queue, scenario replay, and commit-gate workflow.
@@ -26,30 +34,13 @@ What is demonstrable today:
 - FDA 21 CFR 1.1455 spreadsheet exports, EPCIS 2.0 JSON-LD export scaffolding, recall-drill reporting, and public bundle verification.
 - A deterministic Inflow Lab simulator for demos, onboarding, ingestion testing, and design-partner walkthroughs.
 
-Public proof surfaces:
-
-- [regengine.co/proof](https://regengine.co/proof) - synthetic FSMA bundle downloads.
-- [regengine.co/verify](https://regengine.co/verify) - public hash-chain bundle verifier.
-- [regengine.co/proof/recall-drill](https://regengine.co/proof/recall-drill) - synthetic recall-drill proof path.
-
 ## Repositories
 
-### [RegEngine](https://github.com/regengine/RegEngine)
-
-Core product repository.
-
-- FastAPI backend plus Next.js frontend.
-- FSMA ingestion, Inflow Workbench, validation, compliance scoring, audit evidence, and FDA export.
-- Tenant, user, API-key, audit-log, and production-boundary controls.
-- Pre-production codebase with active hardening around auth, tenant isolation, schema validation, and deploy safety.
-
-### [inflow-lab](https://github.com/regengine/inflow-lab)
-
-Simulator and demo repository.
-
-- Generates realistic FSMA lifecycle events and RegEngine-compatible ingest payloads.
-- Supports local mock demos, shared demo environments, live-ingest trials, pressure testing, and remote smoke checks.
-- Stays separate from the customer-facing production application.
+| Repository | Purpose | Status |
+| --- | --- | --- |
+| [RegEngine](https://github.com/regengine/RegEngine) | Core FastAPI and Next.js product: ingestion, Inflow Workbench, validation, evidence persistence, audit, and FDA export. | Pre-production, actively hardened. |
+| [inflow-lab](https://github.com/regengine/inflow-lab) | Mock-first FSMA simulator that emits RegEngine-compatible CTE/KDE payloads for demos, onboarding, smoke tests, and live-ingest trials. | Demo and testing companion. |
+| [.github](https://github.com/regengine/.github) | Public organization profile and GitHub presentation layer. | Documentation-only. |
 
 ## What RegEngine Is Not
 
@@ -63,3 +54,4 @@ Simulator and demo repository.
 - Stage: pre-production, design-partner focused.
 - Product wedge: FSMA 204 food traceability.
 - Primary promise: turn messy supplier and ERP records into verifiable evidence and exports inside the 24-hour FDA response window.
+- Product discipline: public claims should link back to checked-in code, tests, runbooks, or the public proof surfaces above.
