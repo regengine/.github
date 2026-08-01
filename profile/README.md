@@ -1,5 +1,7 @@
 # RegEngine
 
+Inflow prepares, Engine proves.
+
 RegEngine is an FSMA 204 traceability evidence layer for food suppliers and operators.
 
 It sits beside existing ERP, EDI, and supplier systems, turns supply-chain records into FDA-required CTE/KDE evidence, and produces audit-ready exports without asking customers to replace their system of record.
@@ -36,11 +38,11 @@ source records
 
 ## Repositories
 
-| Repository | Purpose | Status |
-| --- | --- | --- |
-| [RegEngine](https://github.com/regengine/RegEngine) | Core FastAPI and Next.js product: ingestion, Inflow Workbench, validation, evidence persistence, audit, and FDA export. | Pre-production, actively hardened. |
-| [inflow-lab](https://github.com/regengine/inflow-lab) | Mock-first FSMA simulator that emits RegEngine-compatible CTE/KDE payloads for demos, onboarding, smoke tests, and live-ingest trials. | Demo and testing companion. |
-| [.github](https://github.com/regengine/.github) | Public organization profile and GitHub presentation layer. | Documentation-only. |
+| Repository | Purpose | Status | License |
+| --- | --- | --- | --- |
+| [RegEngine](https://github.com/regengine/RegEngine) | Core FastAPI and Next.js product: ingestion, Inflow Workbench, validation, evidence persistence, audit, and FDA export. | Pre-production, actively hardened. | Source-visible proprietary (verifier tools Apache 2.0) |
+| [inflow-lab](https://github.com/regengine/inflow-lab) | Mock-first FSMA simulator that emits RegEngine-compatible CTE/KDE payloads for demos, onboarding, smoke tests, and live-ingest trials. | Demo and testing companion. | Apache 2.0 |
+| [.github](https://github.com/regengine/.github) | Public organization profile and GitHub presentation layer. | Documentation-only. | Documentation-only |
 
 ## What RegEngine Is Not
 
