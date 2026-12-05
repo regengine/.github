@@ -13,7 +13,7 @@ acknowledge private reports and coordinate disclosure.
 
 ## Scope
 
-RegEngine is pre-production software with no production customer data.
+RegEngine runs in a staging environment during Beta, with no production customer data.
 The public proof surfaces are in scope for integrity bugs:
 
 - [regengine.co/proof](https://www.regengine.co/proof) — synthetic

@@ -40,7 +40,7 @@ source records
 
 | Repository | Purpose | Status | License |
 | --- | --- | --- | --- |
-| [RegEngine](https://github.com/regengine/RegEngine) | Core FastAPI and Next.js product: ingestion, Inflow Workbench, validation, evidence persistence, audit, and FDA export. | Pre-production, actively hardened. | Source-visible proprietary (verifier tools Apache 2.0) |
+| [RegEngine](https://github.com/regengine/RegEngine) | Core FastAPI and Next.js product: ingestion, Inflow Workbench, validation, evidence persistence, audit, and FDA export. | Preview (Beta), actively hardened. | Source-visible proprietary (verifier tools Apache 2.0) |
 | [inflow-lab](https://github.com/regengine/inflow-lab) | Mock-first FSMA simulator that emits RegEngine-compatible CTE/KDE payloads for demos, onboarding, smoke tests, and live-ingest trials. | Demo and testing companion. | Apache 2.0 |
 | [.github](https://github.com/regengine/.github) | Public organization profile and GitHub presentation layer. | Documentation-only. | Documentation-only |
 
@@ -53,7 +53,7 @@ source records
 
 ## Status
 
-- Stage: pre-production, design-partner focused.
+- Stage: Preview (Beta), design-partner focused.
 - Product wedge: FSMA 204 food traceability.
 - Primary promise: turn messy supplier and ERP records into verifiable evidence and exports inside the 24-hour FDA response window.
 - Product discipline: public claims should link back to checked-in code, tests, runbooks, or the public proof surfaces above.
